@@ -1,0 +1,20 @@
+{
+  "name": "msrest",
+  "package": "msrest",
+  "version": "1.0.0",
+  "title": "مكتبة msrest — مكتبة msrest للغة APL للغة APL",
+  "description": "مكتبة msrest للغة APL. كلمات عربية للغة APL تلف حزمة msrest.",
+  "entry": "msrest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "msrest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "msrest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-msrest"
+}
